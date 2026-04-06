@@ -1,0 +1,43 @@
+<!-- ============================================================
+     form.html — Selection Form Component
+     ============================================================
+     AI Concept: This form collects the GOAL parameters for our
+     Goal-Based Agent — the user defines WHAT they want (country
+     + place type) and the agent works to satisfy that goal.
+     ============================================================ -->
+<section class="container" id="form-container">
+  <div class="form-card animate-pulse-glow">
+    <h2 class="form-card__title">📍 Select Your Destination</h2>
+
+    <!-- Country Selector -->
+    <div class="form-group">
+      <label for="country-select">Country</label>
+      <select id="country-select" aria-label="Select a country">
+        <option value="" disabled selected>Choose a country…</option>
+        <option value="India">🇮🇳  India</option>
+        <option value="Japan">🇯🇵  Japan</option>
+        <option value="UAE">🇦🇪  UAE</option>
+      </select>
+    </div>
+
+    <!-- Place Type Selector -->
+    <div class="form-group">
+      <label for="place-select">Place Type</label>
+      <select id="place-select" aria-label="Select a place type">
+        <option value="" disabled selected>Choose a place type…</option>
+        <option value="Temple">🛕  Temple / Mosque</option>
+        <option value="Restaurant">🍽️  Restaurant</option>
+        <option value="Public Place">🏛️  Public Place</option>
+        <option value="Authority Interaction">👮  Authority Interaction</option>
+      </select>
+    </div>
+
+    <!-- Submit -->
+    <button id="btn-get-guidance" class="btn-primary" type="button">
+      ✨ Get Guidance
+    </button>
+
+    <!-- Inline validation message -->
+    <p id="form-error" class="form-error" role="alert"></p>
+  </div>
+</section>

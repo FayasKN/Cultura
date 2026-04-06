@@ -1,0 +1,23 @@
+<!-- ============================================================
+     results.html — Results Output Component
+     ============================================================
+     This container is populated dynamically by ui.js.
+     The results-grid holds four color-coded cards.
+     ============================================================ -->
+<section class="container section" id="results-container">
+  <!-- 
+    This section starts empty. When the user clicks "Get Guidance",
+    the AI agent populates this area with result cards.
+    
+    The empty state is shown by default until a query is made.
+  -->
+  <div id="results-output">
+    <div class="empty-state">
+      <div class="empty-state__icon">🧭</div>
+      <p class="empty-state__text">
+        Select a country and place type above to receive<br>
+        personalized cultural guidance.
+      </p>
+    </div>
+  </div>
+</section>

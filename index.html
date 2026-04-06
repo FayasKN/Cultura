@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cultura — AI-powered cultural guidance system for global travelers. Get real-time tips on do's, don'ts, common mistakes, and sensitive topics for any destination.">
+  <meta name="keywords" content="cultural guide, travel tips, AI agent, rule-based system, India, Japan, UAE">
+  <meta name="author" content="Cultura">
+
+  <title>Cultura – Smart Cultural Guide</title>
+
+  <!-- ── Stylesheets (modular CSS architecture) ────────────── -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <!-- ════════════════════════════════════════════════════════
+       #app — Main Application Shell
+       ════════════════════════════════════════════════════════
+       Each <div> below is a "slot" that gets populated
+       dynamically by main.js using loadComponent().
+       This keeps index.html clean and components reusable.
+       ════════════════════════════════════════════════════════ -->
+  <div id="app">
+
+    <!-- Header slot: title + tagline -->
+    <div id="header-slot"></div>
+
+    <!-- Form slot: country & place selectors -->
+    <div id="form-slot"></div>
+
+    <!-- Results slot: output cards -->
+    <div id="results-slot"></div>
+
+    <!-- Try New slot: random tip generator -->
+    <div id="trynew-slot"></div>
+
+    <!-- Footer slot: credits & AI concept tags -->
+    <div id="footer-slot"></div>
+
+    <!-- Dock slot: fixed bottom navigation -->
+    <div id="dock-slot"></div>
+
+  </div>
+
+  <!-- ── Scripts (order matters: data → utils → agent → ui → main → enhancements) ── -->
+  <script src="data/culturalData.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/agent.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/cursor.js"></script>
+</body>
+</html>
